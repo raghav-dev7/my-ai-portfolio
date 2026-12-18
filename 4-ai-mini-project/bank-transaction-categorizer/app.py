@@ -9,7 +9,13 @@ import re
 from dotenv import load_dotenv
 from groq import Groq
 
-load_dotenv()
+# --------------------------------------------------
+# BASE DIRECTORY AND ENVIRONMENT
+# --------------------------------------------------
+
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+
+load_dotenv(os.path.join(BASE_DIR, ".env"))
 
 
 # --------------------------------------------------
@@ -50,7 +56,12 @@ MODEL = "openai/gpt-oss-20b"
 
 @st.cache_data
 def load_data():
-    return pd.read_csv("data/bank_transactions.csv")
+
+    data_path = os.path.join(
+        BASE_DIR, "data", "bank_transactions.csv"
+    )
+
+    return pd.read_csv(data_path)
 
 
 # --------------------------------------------------
@@ -202,11 +213,16 @@ def categorize_transactions(df):
 
     client = Groq(api_key=api_key)
 
+    prompt_path = os.path.join(
+        BASE_DIR, "prompts", "categorization_prompt.txt"
+    )
+
     with open(
-        "prompts/categorization_prompt.txt",
+        prompt_path,
         "r",
         encoding="utf-8"
     ) as file:
+
         system_prompt = file.read()
 
     results = []
@@ -254,6 +270,7 @@ def categorize_transactions(df):
 
         try:
             result = json.loads(content)
+
         except json.JSONDecodeError:
             raise ValueError("AI returned invalid JSON.")
 
@@ -324,6 +341,7 @@ def calculate_monthly_finances(df):
     ].copy()
 
     if approved.empty:
+
         return pd.DataFrame(
             columns=["month", "income", "spending", "savings"]
         )
@@ -363,11 +381,16 @@ def generate_monthly_insight(month_summary, category_summary):
 
     client = Groq(api_key=api_key)
 
+    prompt_path = os.path.join(
+        BASE_DIR, "prompts", "insights_prompt.txt"
+    )
+
     with open(
-        "prompts/insights_prompt.txt",
+        prompt_path,
         "r",
         encoding="utf-8"
     ) as file:
+
         system_prompt = file.read()
 
     insight_data = {
@@ -454,10 +477,12 @@ uploaded_file = st.file_uploader(
 try:
 
     if uploaded_file is not None:
+
         df = pd.read_csv(uploaded_file)
         st.success(f"Uploaded: {uploaded_file.name}")
 
     else:
+
         df = load_data()
         st.info("Using the sample bank transaction dataset.")
 
@@ -492,6 +517,7 @@ except Exception as error:
 # --------------------------------------------------
 
 if "dataset_signature" not in st.session_state:
+
     st.session_state.dataset_signature = None
 
 if st.session_state.dataset_signature != dataset_signature:
@@ -501,9 +527,11 @@ if st.session_state.dataset_signature != dataset_signature:
     st.session_state.dataset_signature = dataset_signature
 
 if "categorized_df" not in st.session_state:
+
     st.session_state.categorized_df = None
 
 if "monthly_insights" not in st.session_state:
+
     st.session_state.monthly_insights = {}
 
 
@@ -543,6 +571,7 @@ if page == "Dashboard":
             st.success("Categorization completed!")
 
         except Exception as error:
+
             st.error(f"AI categorization failed: {error}")
 
     if st.session_state.categorized_df is None:
@@ -575,11 +604,14 @@ if page == "Dashboard":
         col2.metric("Transactions Needing Review", review_count)
 
         if review_count > 0:
+
             st.warning(
                 f"⚠️ {review_count} transactions need manual review. "
                 "They are highlighted in amber below."
             )
+
         else:
+
             st.success("All transactions passed the confidence threshold.")
 
         st.subheader("Monthly Financial Summary")
@@ -668,6 +700,7 @@ elif page == "Transactions":
         )
 
         if filter_status != "All":
+
             categorized = categorized[
                 categorized["status"] == filter_status
             ]
@@ -677,6 +710,7 @@ elif page == "Transactions":
         ).sum()
 
         if review_count > 0:
+
             st.warning(
                 f"{review_count} transactions require manual review."
             )
