@@ -1,0 +1,121 @@
+txn_date,narration,debit,credit,balance
+2026-01-01,123456789012,0,45010,55010
+2026-01-02,123456789067,267,0,54743
+2026-01-03,Money transfer received,0,2036,56779
+2026-01-04,Amazon shopping,1713,0,55066
+2026-01-05,Refund received,0,785,55851
+2026-01-06,Monthly house rent,11961,0,43890
+2026-01-07,Internet bill,709,0,43181
+2026-01-08,Refund received,0,660,43841
+2026-01-09,Swiggy food order,426,0,43415
+2026-01-10,Movie tickets,628,0,42787
+2026-01-11,EMI payment,4965,0,37822
+2026-01-12,Money transfer received,0,1909,39731
+2026-01-13,Refund received,0,753,40484
+2026-01-14,Mobile recharge,253,0,40231
+2026-01-15,Electricity bill,1229,0,39002
+2026-01-16,Amazon shopping,1861,0,37141
+2026-01-17,Internet bill,761,0,36380
+2026-01-18,Mobile recharge,373,0,36007
+2026-01-19,Salary credited,0,44932,80939
+2026-01-20,Mobile recharge,320,0,80619
+2026-01-21,Money transfer received,0,2062,82681
+2026-01-22,EMI payment,5088,0,77593
+2026-01-23,Refund received,0,676,78269
+2026-01-24,Amazon shopping,1791,0,76478
+2026-01-25,Uber ride,255,0,76223
+2026-01-26,Internet bill,897,0,75326
+2026-01-27,Money transfer received,0,1966,77292
+2026-01-28,Salary credited,0,44983,122275
+2026-01-29,Grocery purchase,1545,0,120730
+2026-01-30,EMI payment,5058,0,115672
+2026-01-31,Money transfer received,0,2045,117717
+2026-02-01,Mobile recharge,361,0,117356
+2026-02-02,Grocery purchase,1588,0,115768
+2026-02-03,Salary credited,0,44990,160758
+2026-02-04,Internet bill,774,0,159984
+2026-02-05,Money transfer received,0,1920,161904
+2026-02-06,ATM withdrawal,1968,0,159936
+2026-02-07,Monthly house rent,12001,0,147935
+2026-02-08,Internet bill,770,0,147165
+2026-02-09,Amazon shopping,1864,0,145301
+2026-02-10,EMI payment,4987,0,140314
+2026-02-11,Amazon shopping,1835,0,138479
+2026-02-12,Grocery purchase,1577,0,136902
+2026-02-13,Grocery purchase,1429,0,135473
+2026-02-14,EMI payment,4987,0,130486
+2026-02-15,Amazon shopping,1851,0,128635
+2026-02-16,EMI payment,5027,0,123608
+2026-02-17,Swiggy food order,370,0,123238
+2026-02-18,Uber ride,331,0,122907
+2026-02-19,Amazon shopping,1860,0,121047
+2026-02-20,Zomato restaurant,582,0,120465
+2026-02-21,Mobile recharge,310,0,120155
+2026-02-22,Mobile recharge,246,0,119909
+2026-02-23,Grocery purchase,1535,0,118374
+2026-02-24,Movie tickets,500,0,117874
+2026-02-25,Zomato restaurant,550,0,117324
+2026-02-26,Amazon shopping,1739,0,115585
+2026-02-27,Swiggy food order,380,0,115205
+2026-02-28,Amazon shopping,1749,0,113456
+2026-03-01,Electricity bill,1124,0,112332
+2026-03-02,Mobile recharge,356,0,111976
+2026-03-03,Grocery purchase,1458,0,110518
+2026-03-04,Grocery purchase,1488,0,109030
+2026-03-05,Grocery purchase,1541,0,107489
+2026-03-06,Movie tickets,621,0,106868
+2026-03-07,Movie tickets,665,0,106203
+2026-03-08,Electricity bill,1264,0,104939
+2026-03-09,Refund received,0,813,105752
+2026-03-10,Swiggy food order,399,0,105353
+2026-03-11,EMI payment,4906,0,100447
+2026-03-12,Internet bill,817,0,99630
+2026-03-13,Movie tickets,516,0,99114
+2026-03-14,Uber ride,200,0,98914
+2026-03-15,Monthly house rent,12072,0,86842
+2026-03-16,Zomato restaurant,571,0,86271
+2026-03-17,ATM withdrawal,2083,0,84188
+2026-03-18,Uber ride,284,0,83904
+2026-03-19,ATM withdrawal,2044,0,81860
+2026-03-20,Zomato restaurant,592,0,81268
+2026-03-21,Money transfer received,0,2055,83323
+2026-03-22,EMI payment,4929,0,78394
+2026-03-23,Electricity bill,1262,0,77132
+2026-03-24,Mobile recharge,304,0,76828
+2026-03-25,Salary credited,0,44965,121793
+2026-03-26,EMI payment,4962,0,116831
+2026-03-27,Grocery purchase,1467,0,115364
+2026-03-28,Refund received,0,747,116111
+2026-03-29,Uber ride,344,0,115767
+2026-03-30,Uber ride,186,0,115581
+2026-03-31,Money transfer received,0,1968,117549
+2026-04-01,Zomato restaurant,565,0,116984
+2026-04-02,Movie tickets,544,0,116440
+2026-04-03,Uber ride,208,0,116232
+2026-04-04,Electricity bill,1202,0,115030
+2026-04-05,Money transfer received,0,1942,116972
+2026-04-06,Grocery purchase,1540,0,115432
+2026-04-07,Uber ride,211,0,115221
+2026-04-08,Movie tickets,606,0,114615
+2026-04-09,Monthly house rent,12085,0,102530
+2026-04-10,Grocery purchase,1461,0,101069
+2026-04-11,Swiggy food order,441,0,100628
+2026-04-12,Zomato restaurant,592,0,100036
+2026-04-13,ATM withdrawal,1938,0,98098
+2026-04-14,Amazon shopping,1889,0,96209
+2026-04-15,Amazon shopping,1821,0,94388
+2026-04-16,Swiggy food order,389,0,93999
+2026-04-17,Money transfer received,0,2014,96013
+2026-04-18,Zomato restaurant,520,0,95493
+2026-04-19,Internet bill,790,0,94703
+2026-04-20,Refund received,0,781,95484
+2026-04-21,Monthly house rent,12040,0,83444
+2026-04-22,Money transfer received,0,1921,85365
+2026-04-23,Internet bill,780,0,84585
+2026-04-24,Swiggy food order,326,0,84259
+2026-04-25,Movie tickets,592,0,83667
+2026-04-26,Money transfer received,0,1932,85599
+2026-04-27,Zomato restaurant,516,0,85083
+2026-04-28,Grocery purchase,1449,0,83634
+2026-04-29,Amazon shopping,1813,0,81821
+2026-04-30,Salary credited,0,44929,126750
