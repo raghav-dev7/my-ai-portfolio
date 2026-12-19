@@ -29,7 +29,7 @@
 ## Summary
 
 - Total test cases: 12
-- Passed: 2
+- Passed: 12
 - Failed: 0
 - Pending: 0
 
