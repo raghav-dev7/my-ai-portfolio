@@ -102,3 +102,15 @@ My goal is to strengthen my programming skills, explore practical Generative AI 
 ---
 
 *Built as part of my individual Generative AI student portfolio.*
+
+## 📸 Project Screenshots
+
+### Dashboard
+![SpendWise AI Dashboard](screenshots/dashboard.png)
+
+### Categorized Transactions
+![Categorized Transactions](screenshots/transactions.png)
+
+### AI Financial Insights
+![AI Financial Insights](screenshots/insights.png)
+
