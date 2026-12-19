@@ -18,11 +18,11 @@
 | TC03 | Upload CSV with missing column | Missing-column error | Missing required columns error displayed.| Pass |
 | TC04 | Upload invalid transaction date | Date validation error | Displayed "Invalid transaction date found." | Pass |
 | TC05 | Enter non-numeric debit value | Numeric validation error | Displayed "Invalid numeric value in debit column." | Pass |
-| TC06 | Enter negative transaction amount | Validation error | "Displayed ""Negative transaction amounts are invalid.""" | Pass |
+| TC06 | Enter negative transaction amount | Validation error | Displayed "Negative transaction amounts are invalid." | Pass |
 | TC07 | Both debit and credit have values | Transaction validation error | Displayed "Each transaction must have either debit or credit, not both." | Pass |
 | TC08 | Neither debit nor credit has a value | Transaction validation error | Rejected transaction with both debit and credit blank. | Pass |
 | TC09 | Transaction has reference-only narration | AI returns a valid category or flags for review | Reference-only narration was flagged for manual review; categorization completed successfully. | Pass |
-| TC10 | Upload a refund recorded as credit | Credit is included in monthly inflows | Refund transaction was categorized as Other and approved as a credit | Pass |
+| TC10 | Upload a refund recorded as credit | Credit is included in monthly inflows | Refund transaction was categorized as Other, approved, and included in the monthly credit calculations. | Pass |
 | TC11 | Increase confidence threshold | More uncertain transactions move to review | Verified by user | Pass |
 | TC12 | Generate monthly AI insight | Spending insight is displayed | Verified by user | Pass |
 
@@ -35,9 +35,11 @@
 
 ## Observations
 
-The application has been run successfully. AI categorization, monthly insights, and confidence threshold adjustments have been tested.
+All 12 test cases were executed and recorded.
 
-The remaining test cases must be executed and their actual results recorded before final submission.
+The application successfully handled valid and invalid CSV files, transaction validation, reference-only narrations, refund transactions, confidence threshold adjustments, and AI-generated monthly insights.
+
+The test results indicate that the tested application workflows behaved as expected. Further testing with manually labelled transactions would help evaluate categorization accuracy more reliably.
 
 ## Prompt Improvement and Retesting
 

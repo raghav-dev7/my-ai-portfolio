@@ -37,11 +37,20 @@ Use appropriate exception handling and avoid silently accepting invalid data.
 
 ### 3. Result and Measurement
 
+### 3. Result and Measurement
+
 - Library: Pandas
 - Application: Streamlit
 - Validation implemented: Required columns, dates, numeric values and transaction amounts.
-- Initial testing: Valid CSV upload and validation worked successfully.
-- Additional edge-case testing: Pending.
+- Total test cases: 12
+- Passed: 12
+- Failed: 0
+- Empty CSV validation: Passed.
+- Missing column validation: Passed.
+- Invalid date and numeric value validation: Passed.
+- Negative amount validation: Passed.
+- Debit/credit validation: Passed.
+- Result: The application successfully handled all recorded CSV validation test cases.
 
 ### 4. Learning
 

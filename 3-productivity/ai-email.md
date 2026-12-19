@@ -10,10 +10,22 @@ The application uses Python, Streamlit, Pandas and the Groq API to categorize ba
 
 I have also implemented CSV validation, confidence-based manual review and transaction privacy masking.
 
-I am currently completing the testing documentation and preparing the project for submission.
+The application has been tested using 12 test cases, with all 12 tests passing. The project is deployed using Streamlit Community Cloud.
 
 Thank you for your guidance and support.
 
 Regards,  
 Raghav J  
 BE CSE
+
+---
+
+## What I Verified
+
+1. Checked the technical details mentioned in the email against the completed application.
+2. Verified the test results in the project test log.
+3. Confirmed that the live deployment link is available.
+
+## Learning
+
+AI can help create professional emails quickly, but project status, technical details and test results should be verified before sending.

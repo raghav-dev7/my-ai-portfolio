@@ -20,9 +20,13 @@ Sometimes the AI returned an incorrect JSON structure or categorized uncertain t
 
 ## 4. Improvements I Made
 
-I improved the categorization prompt to require a consistent JSON structure. I also added input validation, sensitive information masking, confidence-based review, and error handling.
+I improved the categorization prompt to require a consistent JSON structure. Initially, the AI returned a different top-level JSON key than the application expected. I corrected the prompt and successfully retested the application.
 
-I tested the application with 12 test cases covering valid and invalid CSV files, transaction amounts, refunds, confidence thresholds, and AI-generated insights.
+I also added input validation, sensitive information masking, confidence-based review, and error handling.
+
+I tested the application with 12 test cases, and all 12 passed. The tests covered valid and invalid CSV files, transaction amounts, refunds, confidence thresholds, and AI-generated insights.
+
+The prompt correction resolved the JSON structure mismatch. However, I have not yet measured overall categorization accuracy against manually labelled data.
 
 ## 5. Future Improvements
 

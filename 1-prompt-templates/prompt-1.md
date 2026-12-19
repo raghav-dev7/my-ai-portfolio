@@ -43,12 +43,10 @@ Rules:
 
 ### 3. Result and Measurement
 
-- AI model: openai/gpt-oss-20b
-- AI provider: Groq API
-- Output format: JSON
-- Categories: 7 predefined categories
-- Initial application test: Successfully categorized the uploaded sample transactions.
-- Measured accuracy: To be evaluated using manually labelled test transactions.
+- Test dataset: 120 transactions.
+- Retest result: 99 approved and 21 marked as Needs review.
+- JSON response validation: Successfully completed after correcting the top-level key to `categories`.
+- Classification accuracy: Not yet measured against manually labelled ground-truth data.
 
 ### 4. Learning
 

@@ -49,6 +49,9 @@
 - Tested confidence threshold adjustments.
 - Verified monthly financial calculations.
 - Tested AI spending insights.
+- 12 test cases executed.
+- 12 passed, 0 failed.
+- Prompt JSON structure issue identified and corrected during retesting.
 
 ### Slide 8 – Responsible AI
 - Mask sensitive information before AI processing.
@@ -63,5 +66,12 @@
 - Combines AI with traditional data processing.
 - Can be improved with more testing and better categorization accuracy.
 
-## What I Verified
-This outline was reviewed against the actual features implemented in the project. Final presentation results should be updated after completing the full test log.
+## Slide 10 - What I Verified
+
+1. Checked the slide content against the implemented application features.
+2. Verified the testing results against the project test log.
+3. Confirmed the technologies and AI workflow used in the project.
+
+## Slide 11 - Learning
+
+AI can help organize technical information into a clear presentation, but all features, testing results and technical claims must be verified against the actual project.
