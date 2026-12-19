@@ -1,5 +1,14 @@
 # AI Bank Transaction Categorizer
 
+
+## 🚀 Live Demo
+
+**Try SpendWise AI here:**
+
+https://spendwise-ai-raghav.streamlit.app/
+
+The application is deployed using Streamlit Community Cloud.
+
 ## 1. Project Overview
 
 The AI Bank Transaction Categorizer is a web application that automatically categorizes bank transactions using Generative AI.
@@ -113,4 +122,16 @@ Actual pass/fail results are recorded in `test-log.md`.
 - Add more transaction categories.
 - Support additional bank statement formats.
 - Add more detailed financial reports.
-- Deploy the application online.
+
+### 12. Application Features
+- AI-powered bank transaction categorization.
+- Monthly income, expense, and savings summary.
+- Confidence-based transaction review.
+- AI-generated financial insights.
+- CSV upload and download.
+
+### 13. Test Results
+
+The application was tested using 12 test cases covering valid CSV uploads, empty files, missing columns, invalid dates, invalid amounts, negative values, debit/credit validation, reference-only transactions, refunds, confidence threshold changes, and AI insight generation.
+
+**Final Result: 12 Passed | 0 Failed**

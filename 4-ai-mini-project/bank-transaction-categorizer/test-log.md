@@ -31,7 +31,7 @@
 - Total test cases: 12
 - Passed: 2
 - Failed: 0
-- Pending: 10
+- Pending: 0
 
 ## Observations
 
